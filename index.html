@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2230%22 fill=%22%23B31919%22/><text x=%2250%22 y=%2263%22 font-size=%2240%22 font-family=%22'Playfair Display', Georgia, serif%22 font-style=%22italic%22 font-weight=%22bold%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>WAH</text></svg>">
+  <title>Wahyu Aprian Hadiansyah | System Analyst & Developer Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Wahyu Aprian Hadiansyah, System Analyst, Web Developer, and Data Scientist. Graduate from Gunadarma University with dynamic skills in web design, systems mapping, and data modeling.">
+  <meta name="keywords" content="Wahyu Aprian Hadiansyah, System Analyst, Web Developer, Data Scientist, Portfolio, Laravel, CodeIgniter, React, BERT, NLP, SDLC">
+  <meta name="author" content="Wahyu Aprian Hadiansyah">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wahyu Aprian Hadiansyah | System Analyst & Developer Portfolio">
+  <meta property="og:description" content="Personal portfolio of Wahyu Aprian Hadiansyah. Discover selected systems, code works, research, and technical stack.">
+  <meta property="og:image" content="assets/images/profile-hero.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Wahyu Aprian Hadiansyah | System Analyst & Developer Portfolio">
+  <meta property="twitter:description" content="Personal portfolio of Wahyu Aprian Hadiansyah. Discover selected systems, code works, research, and technical stack.">
+  <meta property="twitter:image" content="assets/images/profile-hero.png">
+
+  <!-- Google Fonts - Outfit, Playfair Display, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css?v=22">
+  <link rel="stylesheet" href="assets/css/main.css?v=22">
+  <link rel="stylesheet" href="assets/css/components.css?v=22">
+  <link rel="stylesheet" href="assets/css/animations.css?v=22">
+</head>
+<body>
+
+  <!-- Dynamic Portfolio Data (Loads portfolioData object) -->
+  <script src="data/portfolio.js"></script>
+
+  <main>
+    <!-- Background Hero Blur -->
+    <div class="glow-blob hero-glow"></div>
+    
+    <!-- Navigation Header -->
+    <header class="header-wrapper animate-fade-in delay-100">
+      <h1 class="logo" id="logo-text">Wahyu</h1>
+      
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#">Home</a>
+        <a href="#projects">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      
+      <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-nav-overlay" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#">Home</a>
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container hero-content">
+      <div class="hero-headers animate-fade-in-up delay-200">
+        <h2 class="hero-title-name" id="hero-name">Hi I'm Wahyu Aprian</h2>
+        <h3 class="hero-title-role" id="hero-role">Web & Cloud Engineer</h3>
+      </div>
+      
+      <div class="hero-image-wrapper animate-fade-in-up delay-400">
+        <!-- Floating badge left: status -->
+        <div class="glass-badge badge-freelance animate-fade-in-up delay-600">
+          <div class="status-dot">
+            <span class="ping"></span>
+            <span class="dot"></span>
+          </div>
+          <span class="text-sm font-medium" id="hero-availability">Open for freelance & full-time work</span>
+        </div>
+        
+        <!-- Background highlight glow & ring for profile picture -->
+        <div class="hero-profile-glow"></div>
+        <div class="hero-profile-ring"></div>
+        
+        <!-- Hero Profile Image -->
+        <img id="hero-img" class="hero-image" src="assets/images/profile-hero.png" alt="Wahyu Aprian Hero Picture" width="600" height="700">
+        <div class="hero-fade-gradient"></div>
+        
+        <!-- Floating badge right: tagline -->
+        <div class="hero-tagline animate-fade-in-up delay-700">
+          <p id="hero-tagline-text">I design intuitive digital products that solve real problems and deliver meaningful user experiences.</p>
+        </div>
+        
+
+        <!-- Floating badge bottom-right: View projects action -->
+        <div class="badge-projects-btn animate-fade-in-up delay-900">
+          <a href="#projects" class="btn-dark">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+            View Project
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Mobile Hero Details Section -->
+    <div class="w-full mobile-hero-details animate-fade-in-up delay-1000">
+      <div class="glass-badge">
+        <div class="status-dot">
+          <span class="ping"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="text-sm font-medium" id="mobile-availability">Open for freelance & full-time work</span>
+      </div>
+      
+      <p class="mobile-tagline" id="mobile-tagline-text">I design intuitive digital products that solve real problems and deliver meaningful user experiences.</p>
+
+      
+      <a href="#projects" class="btn-dark" style="width: 100%; max-width: 280px; justify-content: center;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+        View Project
+      </a>
+    </div>
+
+    <!-- Principles Section -->
+    <section class="section">
+      <h3 class="section-title">My Principles</h3>
+      <div class="principles-wrapper">
+        <!-- Floating bubbles left -->
+        <div class="principles-side left" id="principles-left">
+          <!-- Dynamically Rendered -->
+        </div>
+        
+        <!-- Core Text block -->
+        <div class="principles-center">
+          <h2 id="principles-paragraph">
+            I engineer scalable web applications and robust cloud infrastructures by combining clean code, modern architecture, and strong problem-solving to deliver reliable and impactful digital solutions.
+          </h2>
+        </div>
+        
+        <!-- Floating bubbles right -->
+        <div class="principles-side right" id="principles-right">
+          <!-- Dynamically Rendered -->
+        </div>
+      </div>
+      
+      <!-- Mobile Floating principles layout -->
+      <div class="mobile-principles" id="principles-mobile">
+        <!-- Dynamically Rendered -->
+      </div>
+    </section>
+
+    <!-- Tech Stack / Skills Section -->
+    <section class="section">
+      <div class="glow-blob skills-glow"></div>
+      <h3 class="section-title reveal">Tech Stack & Tools</h3>
+      <p class="tech-stack-paragraph reveal delay-200">A constantly expanding toolkit that I use to build robust, scalable, and beautiful digital products.</p>
+      
+      <div class="tech-marquee-container reveal delay-400" id="tech-track">
+        <!-- Dynamically Rendered Rows -->
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section">
+      <div class="glow-blob process-glow-1"></div>
+      <div class="glow-blob process-glow-2"></div>
+      <h3 class="section-title reveal">My Process</h3>
+      <h2 class="process-subtitle reveal delay-200">Here's how I work</h2>
+      
+      <div class="process-cards-wrap" id="process-cards">
+        <!-- Dynamically Rendered -->
+      </div>
+    </section>
+
+    <!-- Works / Projects Section -->
+    <section id="projects" class="section">
+      <h3 class="section-title reveal">Selected Works</h3>
+      <h2 class="process-subtitle works-title reveal delay-200">My Recent Projects</h2>
+      
+      <!-- Category Tabs Filters -->
+      <div class="works-filters reveal delay-300" id="works-filters">
+        <!-- Dynamically Rendered -->
+      </div>
+      
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+        <!-- Dynamically Rendered -->
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h3 class="section-title reveal">Who am i</h3>
+      <h2 class="process-subtitle works-title reveal delay-200">Getting to Know me</h2>
+      
+      <div class="about-content-wrap">
+        <!-- Left picture and socials -->
+        <div class="about-left-side reveal delay-300">
+          <div class="about-image-card">
+            <div class="about-image-frame">
+              <div class="about-image-container">
+                <img id="about-img" src="assets/images/profile-about.png" alt="Wahyu Aprian About Image">
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-social-header">
+            <div class="about-social-links">
+              <!-- LinkedIn -->
+              <a href="#" class="linkedin" aria-label="LinkedIn Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <!-- Instagram -->
+              <a href="#" class="instagram" aria-label="Instagram Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <!-- GitHub -->
+              <a href="#" class="github" aria-label="GitHub Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <!-- Mail / Email -->
+              <a href="#" class="email" aria-label="Send Email">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+            </div>
+            
+            <div class="about-card-badge">
+              <h4 class="about-badge-name" id="about-badge-name">Wahyu Aprian</h4>
+              <p class="about-badge-role" id="about-badge-role">Web & Cloud Engineer</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right info bio and timeline -->
+        <div class="about-right-side reveal delay-500">
+          <p class="about-bio" id="about-bio-text">I'm a Web & Cloud Engineer passionate about learning, exploring ideas, and building digital experiences that solve real problems.</p>
+          
+          <!-- Experience Timeline -->
+          <div class="about-timeline-section">
+            <h3 class="about-timeline-title">Work Experience</h3>
+            <div class="timeline-wrap" id="timeline-container">
+              <!-- Dynamically Rendered -->
+            </div>
+          </div>
+          
+          <!-- Education Timeline -->
+          <div class="about-timeline-section">
+            <h3 class="about-timeline-title">Education</h3>
+            <div class="timeline-wrap" id="education-container">
+              <!-- Dynamically Rendered -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificates sub-section -->
+      <div class="about-certificates-wrap reveal delay-600">
+        <h3 class="certificates-title">Professional Certificates</h3>
+        <div class="certificates-grid" id="certificates-container">
+          <!-- Dynamically Rendered -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="glow-blob contact-glow"></div>
+      
+      <div class="contact-wrap">
+        <h2 class="contact-title reveal">Let's Build Something Great</h2>
+        <p class="contact-paragraph reveal delay-200">Open to new opportunities, collaborations, and meaningful projects. Let's build something impactful together.</p>
+        
+        <div class="reveal delay-400">
+          <a href="mailto:wahyuaprian@example.com" class="contact-action-btn" id="contact-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-wrapper">
+        <p class="footer-copyright" id="footer-copyright">&copy; 2026 Wahyu Aprian. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="linkedin">LinkedIn</a>
+          <a href="#" class="instagram">Instagram</a>
+          <a href="#" class="email">Email</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Project Details Modal Dialog -->
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog">
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-content-card">
+        <!-- Close Button -->
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Carousel -->
+        <div class="modal-carousel">
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track" id="modal-carousel-track">
+              <!-- Slides Rendered Dynamically -->
+            </div>
+          </div>
+          <!-- Navigation Arrows -->
+          <button class="carousel-arrow prev" id="carousel-prev-btn" aria-label="Previous slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <button class="carousel-arrow next" id="carousel-next-btn" aria-label="Next slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"></path>
+            </svg>
+          </button>
+          <!-- Dots indicators -->
+          <div class="carousel-indicators" id="modal-carousel-indicators">
+            <!-- Rendered Dynamically -->
+          </div>
+        </div>
+
+        <!-- Project Info -->
+        <div class="modal-info">
+          <div class="modal-header-row">
+            <h4 class="modal-project-title" id="modal-title">Project Title</h4>
+            <div class="project-tags" id="modal-tags">
+              <!-- Tags Rendered Dynamically -->
+            </div>
+          </div>
+          <p class="modal-project-description" id="modal-description">Project Description details go here...</p>
+          <div class="modal-action-row" id="modal-action-row">
+            <a href="#" target="_blank" class="btn-dark" id="modal-link-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+              </svg>
+              Visit Project Website
+            </a>
+          </div>
+        </div>
+    </div>
+    
+    <!-- Image Lightbox Zoom Overlay -->
+    <div class="image-lightbox" id="image-lightbox" aria-hidden="true" role="dialog">
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      
+      <!-- Navigation Arrows -->
+      <button class="lightbox-arrow prev" id="lightbox-prev-btn" aria-label="Previous image">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"></path>
+        </svg>
+      </button>
+      <button class="lightbox-arrow next" id="lightbox-next-btn" aria-label="Next image">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18l6-6-6-6"></path>
+        </svg>
+      </button>
+
+      <button class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close zoom view">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="Enlarged project screenshot">
+      </div>
+    </div>
+  </main>
+
+  <!-- JS Interactions -->
+  <script src="assets/js/renderer.js"></script>
+  <script src="assets/js/interactions.js"></script>
+</body>
+</html>
