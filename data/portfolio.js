@@ -157,7 +157,8 @@ window.portfolioData = {
           "assets/images/projects/sanore-detail.png"
         ],
         description: "Developed SANORE, a premium perfume e-commerce web application. Built custom interactive shopping interfaces, catalog filters, responsive layout structures, and cart state management using pure vanilla JavaScript.",
-        link: "https://sanore.vercel.app/"
+        link: "https://sanore.vercel.app/",
+        directLink: true
       },
       {
         id: 6,
@@ -302,7 +303,7 @@ window.portfolioData = {
       },
       {
         degree: "Teknik Komputer Jaringan",
-        institution: "SMK Negeri 3 Depok",
+        institution: "SMK Negeri 3 Jakarta",
         year: "2018 - 2021",
         logo: "assets/images/logo-smk.png"
       }
